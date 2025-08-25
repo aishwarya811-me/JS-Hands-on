@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HANDSON</title>
+    <link rel="stylesheet" href="HANDSON.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <h2>JS-HANDSON</h2>
+    <div>
+      <h4>1. Write a program that takes a number and prints whether the number is divisible by 6 and 9 or not.</h4>
+      <pre>
+            let n=Number(prompt("enter a number"));
+            if(n%6==0 && n%9==0)
+            {
+                  console.log("number is divisible by 6 and 9");
+            }
+            else{
+                  console.log("number is not divisible by 6 and 9")
+            }
+      </pre>
+    </div>
+    
+    <div>
+      <h4>2. You are given an integer A, denoting the age of a person, and your task is to determine
+            whether he/she is eligible to vote or not.</h4>
+      <pre>
+            let A;
+            if(A>=18)
+            {
+                  console.log("eligible");
+            }
+            else{
+                  console.log("not eligible");
+            }
+      </pre>
+    </div>
+    <div>
+      <h4>3. PrepBuddy wants you to get familiar with various Relational operators. He provides you
+          with two integer values X and Y and asks you to find the relation between them.The
+          relationships between integer X and Y are as follows: If X<, it means that X is smaller
+          than Y.
+          If X > Y , it means that X is greater than Y .
+          If X = Y , it means that X is equal to Y.</h4>
+      <pre>
+            let X,Y;
+            if(X>Y)
+            {
+                  console.log("X is greater than Y");
+            }
+            else if(X<Y)
+            {
+                  console.log("X is smaller than Y");
+            }
+            else if(X==Y)
+            {
+                  console.log("X is equal to Y");
+            }
+      </pre>
+    </div>
+    
+    <div>
+      <h4>4. Your school has the following grading system based upon the marks(M) obtained by a
+          student:If M ≤ 10 , the grade will be E.If 11≥M ≤20 , the grade will be D . If 21 ≥ M ≤
+          30 , the grade will be C .
+          If 31 ≥ M ≤ 40 , the grade will be B .
+          If 41≥M≤50 , the grade will be .
+          Your friend will enter his marks out of 50, and your task is to print his grades using a
+          switch statement.</h4>
+      <pre>
+            let M=Number(prompt("enter the marks"));
+            if(M<=10)
+            {
+                  console.log("Grade E");
+            }
+            else if(M>=11 && M<=20)
+            {
+                  console.log("Grade D");
+            }
+            else if(M>=21 && M<=30)
+            {
+                  console.log("Grade C");
+            }
+            else if(M>=31 && M<=40)
+            {
+                  console.log("Grade B");
+            }
+            else 
+            {
+                  console.log("Grade A");
+            }
+      </pre>
+    </div>
+    
+    <div>
+      <h4>5. You are provided with a table containing some characters and their corresponding
+          values. Your task will be to find the value from the table corresponding to an input
+          character and return it.
+          <pre>
+            | P or p - PrepBytes |
+            | Z or z - Zenith |
+            | E or e - Expert Coder |
+            | D or d - Data Structure |
+          </pre></h4>
+      
+      <pre>
+            function findValue(char) 
+            {
+                  char = char.toLowerCase(); // Make lookup case-insensitive
+                  if (char === 'p') 
+                        return 'PrepBytes';
+                  else if (char === 'z') 
+                        return 'Zenith';
+                  else if (char === 'e') 
+                        return 'Expert Coder';
+                  else if (char === 'd') 
+                        return 'Data Structure';
+                  else 
+                        return 'Character not found in table';
+            }
+
+            let char = prompt('Enter a character:');
+            console.log(findValue(char)); 
+      </pre>
+    </div>
+    
+    <div>
+      <h4>6. Take three numbers and print the largest number among them if all of three are same
+          print</h4>
+      <pre>
+            let num1 = 10;
+            let num2 = 20;
+            let num3 = 30;
+
+            if (num1 === num2 && num2 === num3) {
+                  console.log("same");
+            } else {
+                  console.log(Math.max(num1, num2, num3));
+            }
+      </pre>
+    </div>
+    
+    <div>
+      <h4>7. You are given 3 distinct integers X, Y, and Z, and your task is to find and return the
+          second smallest integer among the three provided integers.</h4>
+      <pre>
+            function secondSmallest(X, Y, Z) {
+            if ((X < Y && X > Z) || (X < Z && X > Y)) {
+                  return X;
+            } else if ((Y < X && Y > Z) || (Y < Z && Y > X)) {
+                  return Y;
+            } else {
+                  return Z;
+            }
+            }
+            let D=prompt("enter 1st number");
+            let E=prompt("enter 2nd number");
+            let F=prompt("enter 3rd number");
+            console.log(secondSmallest(D,E,F));
+      </pre>
+    </div>
+    
+   <div>
+       <h4>8. Write a program takes takes three angles and checks whether the triangle is acute or
+          obtuse</h4>
+      <pre>
+            function checkTriangleType(angle1, angle2, angle3) {
+            if ((angle1 + angle2 + angle3) != 180) {
+                  console.log("Invalid triangle angles (don't sum to 180°)");
+                  return;
+            }
+
+            if (angle1 > 90 || angle2 > 90 || angle3 > 90) {
+                  console.log("Obtuse triangle");
+            } else {
+                  console.log("Acute triangle");
+            }
+            }
+            let G=prompt("enter 1st angle");
+            let H=prompt("enter 2nd angle");
+            let I=prompt("enter 3rd angle");
+            console.log(checkTriangleType(G,H,I));
+      </pre>
+   </div>
+          <br><br><br>
+    <h1>JS-HANDSON(Iteration Statements)</h1><br>
+    <h2>JS-HANDSON</h2>
+    <div>
+      <h4>1. Take a number from the user and print the count of digits in that number.</h4>
+      <pre>
+            let num = prompt("Enter a number:");
+            num = Math.abs(num); // Handle negative numbers
+            let count = num.toString().length;
+            console.log("Number of digits: " + count);
+      </pre>
+    </div>
+
+    <div>
+      <h4>2. Among all the digits from 0−9, PrepBuddy likes number 5. He has a number and wants
+          you to find out the number of times 5 occurred in the given number.</h4>
+      <pre>
+            let number = prompt("Enter a number:");
+            let occ = 0;
+            let numStr = number.toString();
+            for (let i = 0; i < numStr.length; i++) 
+            {
+                  if (numStr[i] === '5') 
+                  {
+                        occ++;
+                  }
+            }
+            console.log("Number of times 5 occurred: " + occ);
+      </pre>
+    </div>
+
+    <div>
+      <h4>3. You are given an integer N, and your task is to find the sum of all the even integers
+          starting from 1upto N(Ninclusive).</h4>
+      <pre>
+            let N = parseInt(prompt("Enter a number N:"));
+            let sum = 0;
+            for (let i = 1; i <= N; i++) 
+            {
+                  if (i % 2 === 0) 
+                  {
+                        sum += i;
+                  }
+            }
+            console.log("Sum of even numbers up to " + N + ": " + sum);
+      </pre>
+    </div>
+    
+    <div>
+      <h4>4. Write a program that takes a number from the user and get the sum of the digits present
+          in the number.</h4>
+      <pre>
+            let numb = prompt("Enter a number:");
+            let add = 0;
+            let numSt = numb.toString();
+            for (let i = 0; i < numSt.length; i++) 
+            {
+                  add += parseInt(numSt[i]);
+            }
+            console.log("Sum of digits: " + add);
+      </pre>
+    </div>
+
+    <div>
+      <h4>5. Write a program which ask user for no of lines and print a pattern using an asterik .</h4>
+      <pre>
+            let lines = parseInt(prompt("Enter number of lines:"));
+            for (let i = 1; i <= lines; i++) {
+                  let row = '';
+                  for (let j = 0; j < i; j++) 
+                  {
+                        row += '*';
+                  }
+                  console.log(row);
+            }
+      </pre>
+    </div>
+    
+    <div>
+      <h4>6. Write a program which takes a number from user and check whether number is prime
+          number or not a prime number.</h4>
+      <pre>
+            let numbe = parseInt(prompt("Enter a number:"));
+            let isPrime = true;
+            if (numbe <= 1) 
+            {
+                  isPrime = false;
+            } 
+            else 
+            {
+                  for (let i = 2; i <= Math.sqrt(numbe); i++) {
+                        if (numbe % i === 0) {
+                              isPrime = false;
+                              break;
+                        }
+                  }
+            }
+            if (isPrime) 
+            {
+                  console.log(numbe + " is a prime number.");
+            } 
+            else 
+            {
+                  console.log(numbe + " is not a prime number.");
+            }
+      </pre>
+    </div>
+    <div>
+      <h4>7. You are given an integer N, and your task is to print all the integers starting from 1 till
+          N(N inclusive).</h4>
+      <pre>
+            let integer = parseInt(prompt("Enter a number N:"));
+            for (let i = 1; i <= integer; i++) 
+            {
+            console.log(i);
+            }
+      </pre>
+    </div>
+
+    <div>
+      <h4>8. Write a program which takes a number from user and print the table.</h4>
+      <pre>
+            let tab = parseInt(prompt("Enter a number:"));
+            console.log("Multiplication table of " + tab + ":");
+            for (let i = 1; i <= 10; i++) 
+            {
+                  console.log(tab + " x " + i + " = " + (tab * i));
+            }
+      </pre>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="HANDSON.js"></script>
+</body>
+</html>
